@@ -1,96 +1,50 @@
 <div align="center">
 
-<img src="https://github.com/user-attachments/assets/6f9c2274-ba46-4592-9b01-d02eb08b5f5d" width="260"/>
+<img src="https://github.com/user-attachments/assets/6f9c2274-ba46-4592-9b01-d02eb08b5f5d" width="180"/>
 
-<br>
+# Rafali Azzam Arfan
 
-# ✦ Rafali Azzam Arfan ✦
+**Machine Learning Engineer @ Media Info Grup Indonesia** · Jakarta, Indonesia
 
-### *For as long as human history goes on, the past will continue to accumulate*  
-### *History isn't just records of the past*
-### *It's also proof that civilization has continued to advance to the present*
-### *Our present civilization is the result of our past*
+Bridging the gap between state-of-the-art AI research and production systems.
+
+[Website](https://rafaliazz.github.io/) · [Blog](https://rafaliazz.github.io/blog.html) · [Learning Radar](https://rafaliazz.github.io/learning-radar/) · [LinkedIn](https://www.linkedin.com/in/rafali-arfan-427bb9248/) · [Email](mailto:rafali.azzam2245@gmail.com) · [WhatsApp](https://wa.me/+628131084478)
+
+<sub><i>"History isn't just records of the past. It's also proof that civilization has continued to advance to the present."</i></sub>
 
 </div>
 
 ---
 
-## About Me
-✦ Data Science & AI graduate from **Maastricht University**  
-✧ AI trainer & annotator for **advanced LLM models**  
-✶ Focused on **Computer Vision** and **Agentic AI**  
-✹ Solving complex problems through **data & algorithms**  
-✺ Exploring the frontier of **AI and real-world systems**
+## What I do
 
----
+- **Document AI:** OCR, layout detection and reading-order reconstruction that turn scanned media into structured articles, served with Ray Serve and orchestrated with Temporal.
+- **Computer vision:** from fine-tuning detectors on our own annotated data to running them in production.
+- **The software around the models:** APIs, containers, Kubernetes, CI/CD and testing, mostly open-source and self-hosted.
 
-## Tech Stack
+## Featured projects
 
-### ✹ Languages & Core Tools
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+| Project | What it is |
+|---|---|
+| [**colonycount**](https://github.com/rafaliazz/colonycount) | Offline bacterial colony counter for agar plate photos: Python package, CLI and napari plugin. **1.06%** median counting error on held-out plates, vs 10.1% for OpenCFU. |
+| [**StackKit-Net**](https://github.com/rafaliazz/StackKit-Net) | Distilled StackRabbit, a search-based NES Tetris AI, into one CNN with no search at inference: **+7.4 points** move agreement and **42% more lines** per game than StackRabbit's no-search evaluator, on held-out data. My own search built on these networks plays level with live StackRabbit. |
+| [**learning-radar**](https://github.com/rafaliazz/learning-radar) | What I'm learning, in the style of the Thoughtworks Technology Radar. A zero-dependency web app rendered from a CSV. [See it live →](https://rafaliazz.github.io/learning-radar/) |
+
+## Tech stack
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-
-### ✷ Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-### ✺ AI / Machine Learning
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![PaddleOCR](https://img.shields.io/badge/PaddleOCR-0062B0?style=for-the-badge)
 ![OpenCV](https://img.shields.io/badge/OpenCV-27338E?style=for-the-badge&logo=opencv&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Ray](https://img.shields.io/badge/Ray-028CF0?style=for-the-badge&logo=ray&logoColor=white)
+![Temporal](https://img.shields.io/badge/Temporal-000000?style=for-the-badge&logo=temporal&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 
-### ❂ LLM / Generative AI
-![LangChain](https://img.shields.io/badge/LangChain-121212?style=for-the-badge)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-
-### ✧ Computer Vision
-![OpenCV](https://img.shields.io/badge/OpenCV-27338E?style=for-the-badge&logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge)
-![PyTorch Vision](https://img.shields.io/badge/TorchVision-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-
-### ✵ Data Science
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-5A9BD4?style=for-the-badge)
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=rafaliazz&show_icons=true&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=rafaliazz&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=rafaliazz&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-## Connect with me!
-
-<p align="left">
-
-<a href="https://github.com/rafaliazz">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/rafali-arfan-427bb9248/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://wa.me/+628131084478">
-<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-</a>
-
-</p>
+Full picture, including what I'm exploring next: my [learning radar](https://rafaliazz.github.io/learning-radar/).
